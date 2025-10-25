@@ -1,0 +1,22 @@
+D:\Games\CMS\CMS\obj\Debug\netcoreapp2.1\CMS.csprojAssemblyReference.cache
+D:\Games\CMS\CMS\obj\Debug\netcoreapp2.1\CMS.csproj.CoreCompileInputs.cache
+D:\Games\CMS\CMS\obj\Debug\netcoreapp2.1\CMS.AssemblyInfoInputs.cache
+D:\Games\CMS\CMS\obj\Debug\netcoreapp2.1\CMS.AssemblyInfo.cs
+D:\Games\CMS\CMS\bin\Debug\netcoreapp2.1\CMS.deps.json
+D:\Games\CMS\CMS\bin\Debug\netcoreapp2.1\CMS.runtimeconfig.json
+D:\Games\CMS\CMS\bin\Debug\netcoreapp2.1\CMS.runtimeconfig.dev.json
+D:\Games\CMS\CMS\bin\Debug\netcoreapp2.1\CMS.dll
+D:\Games\CMS\CMS\bin\Debug\netcoreapp2.1\CMS.pdb
+D:\Games\CMS\CMS\obj\Debug\netcoreapp2.1\CMS.dll
+D:\Games\CMS\CMS\obj\Debug\netcoreapp2.1\CMS.pdb
+D:\IPG203 Assignment\CMS\CMS\bin\Debug\netcoreapp2.1\CMS.deps.json
+D:\IPG203 Assignment\CMS\CMS\bin\Debug\netcoreapp2.1\CMS.runtimeconfig.json
+D:\IPG203 Assignment\CMS\CMS\bin\Debug\netcoreapp2.1\CMS.runtimeconfig.dev.json
+D:\IPG203 Assignment\CMS\CMS\bin\Debug\netcoreapp2.1\CMS.dll
+D:\IPG203 Assignment\CMS\CMS\bin\Debug\netcoreapp2.1\CMS.pdb
+D:\IPG203 Assignment\CMS\CMS\obj\Debug\netcoreapp2.1\CMS.csprojAssemblyReference.cache
+D:\IPG203 Assignment\CMS\CMS\obj\Debug\netcoreapp2.1\CMS.csproj.CoreCompileInputs.cache
+D:\IPG203 Assignment\CMS\CMS\obj\Debug\netcoreapp2.1\CMS.AssemblyInfoInputs.cache
+D:\IPG203 Assignment\CMS\CMS\obj\Debug\netcoreapp2.1\CMS.AssemblyInfo.cs
+D:\IPG203 Assignment\CMS\CMS\obj\Debug\netcoreapp2.1\CMS.dll
+D:\IPG203 Assignment\CMS\CMS\obj\Debug\netcoreapp2.1\CMS.pdb
